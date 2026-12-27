@@ -1,0 +1,14 @@
+# Core LSR-Active selector and LightEA backbone
+numpy>=1.24
+scipy>=1.10
+
+# Optional: PyTorch multimodal backbones (EVA, MEAformer, PMF-MMEA) and CUDA acceleration
+# torch>=2.0
+# transformers>=4.30
+# tensorboard>=2.14
+# easydict>=1.10
+# tqdm>=4.65
+
+# Optional: TensorFlow structural backbone (Dual-AMN)
+# tensorflow>=2.12
+# tf-keras>=2.15

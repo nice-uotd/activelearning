@@ -182,6 +182,8 @@ Every unlabelled source entity $u \in U$ is represented by 28 features organised
 | | 27 | `log_degree_pct` | Within-pool percentile rank of `log_degree` |
 | | 28 | `top1_rank` | Within-pool descending percentile rank of `sink_top1` |
 
+*Note: `top1_rank` and `sink_top1_pct` are complementary descending/ascending percentile views of `sink_top1` (linearly collinear up to ties); because $P(u)$ is fitted with $\ell_2$-regularised logistic regression on standardised features, this representation is numerically stable.*
+
 ---
 
 ## Experimental Protocol Details
